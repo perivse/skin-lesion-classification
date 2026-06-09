@@ -1,0 +1,19 @@
+echo "# Dataset - imagenes pesadas
+data/raw/
+data/processed/
+
+# Modelos entrenados (.pth pueden ser GBs)
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db" > .gitignore
